@@ -2,7 +2,7 @@ The Adapters plugin currently supports these device types:
 
 #### Predefined Scale Adapter: 
 The Predefined Scale Adapter device provides several built-in standard conversions, including: Length, Power, and 
-Temperature.
+Temperature.  
 ![img_predefined_scale_adapter.png](img%2Fimg_predefined_scale_adapter.png)
 #### Custom Linear Scale Adapter
 ![img_custom_linear_adapter.png](img%2Fimg_custom_linear_adapter.png)
